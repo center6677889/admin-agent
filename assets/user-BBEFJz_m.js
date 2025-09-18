@@ -1,0 +1,1 @@
+import{B as e}from"./index-RgVzkfPx.js";function o(t){return e({url:"/user/list",method:"post",data:t})}function s(t){return e({url:"/user/log/list",method:"post",data:t})}function a(t){return e({url:"/user/detail",headers:{"Content-Type":"application/x-www-form-urlencoded"},method:"post",data:t})}export{s as a,o as l,a as u};
